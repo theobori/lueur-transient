@@ -1,0 +1,23 @@
+* Transient interface for lueur
+:PROPERTIES:
+:CUSTOM_ID: transient-interface-for-lueur
+:END:
+
+[[https://github.com/theobori/lueur-transient/actions/workflows/build.yml][https://github.com/theobori/lueur-transient/actions/workflows/build.yml/badge.svg]]
+
+[[https://builtwithnix.org][https://builtwithnix.org/badge.svg]]
+
+lueur-transient is an Emacs package which contains a Transient interface for lueur.
+
+** Getting started
+:PROPERTIES:
+:CUSTOM_ID: getting-started
+:END:
+To use the project you need [[https://www.gnu.org/software/emacs/][Emacs]] with a version higher or equal than =30.1=, [[https://docs.magit.vc/transient/][Transient]] and [[https://github.com/theobori/lueur][lueur]].
+
+** Installation
+:PROPERTIES:
+:CUSTOM_ID: installation
+:END:
+
+I suggest you follow the instructions at https://telpa.theobori.cafe. Also, you can perform a manual installation, for example by following the steps at http://xahlee.info/emacs/emacs/emacs_installing_packages.html. Otherwise, feel free to use whichever installation method suits you best, I'm thinking specifically of [[https://github.com/radian-software/straight.el][straight.el]].
